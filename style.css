@@ -1,0 +1,199 @@
+html {
+    scroll-behavior: smooth;
+}
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0b0f2b;
+    color: white;
+}
+header {
+    height: 100vh;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+nav h1 {
+    font-size: 28px;
+    color: #5ddcff;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+nav ul li {
+    cursor: pointer;
+}
+
+nav ul li:hover {
+    color: #5ddcff;
+}
+header div {
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+header h2 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+header p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+header a {
+    text-decoration: none;
+    background-color: #5ddcff;
+    color: black;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+header a:hover {
+    background-color: white;
+}
+.about {
+    padding: 80px 40px;
+    background-color: #06091a;
+    text-align: center;
+}
+.about h2 {
+    font-size: 36px;
+    color: #5ddcff;
+    margin-bottom: 20px;
+}
+.about p {
+    font-size: 18px;
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.6;
+}
+.services {
+    padding: 80px 40px;
+    text-align: center;
+}
+.services h2 {
+    font-size: 36px;
+    color: #5ddcff;
+    margin-bottom: 40px;
+}
+.service-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+.card {
+    background-color: #06091a;
+    padding: 30px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 15px 30px rgba(93, 220, 255, 0.4);
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #5ddcff;
+}
+#home {
+    background-color: red;  /* About section */
+}
+
+#missions {
+    background-color: green; /* Missions section */
+}
+#home {
+    background-color: inherit;
+}
+
+#missions {
+    background-color: inherit;
+}
+.service-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto; /* Center the cards */
+}
+@media (max-width: 900px) {
+    .service-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .service-cards {
+        grid-template-columns: 1fr;
+    }
+}
+.card {
+    background-color: #06091a;
+    padding: 30px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 15px 30px rgba(93, 220, 255, 0.4);
+}
+.timeline {
+    padding: 80px 40px;
+    background-color: #06091a;
+    text-align: center;
+}
+
+.timeline h2 {
+    font-size: 36px;
+    color: #5ddcff;
+    margin-bottom: 40px;
+}
+
+.timeline-container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.timeline-item {
+    background-color: #0b0f2b;
+    padding: 20px 30px;
+    border-left: 4px solid #5ddcff;
+    border-radius: 8px;
+    text-align: left;
+}
+.timeline-item:hover {
+    transform: translateX(10px);
+    box-shadow: 0 10px 20px rgba(93,220,255,0.3);
+    transition: 0.3s;
+}
+@media (max-width: 700px) {
+    .timeline-container {
+        flex-direction: column;
+    }
+}
